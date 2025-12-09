@@ -20,7 +20,3 @@ This documentation is part of the **ITC-544 Capstone Project** and reflects the 
 - Backup and disaster recovery policies for operational continuity  
 
 ---
-
-➡️ Continue to [Network & Systems Design →](Network-and-Systems-Design.md)
-
-
