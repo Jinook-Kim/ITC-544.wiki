@@ -13,5 +13,3 @@ This section establishes the foundational architecture of the enterprise network
 | [Technologies & Software](https://github.com/Jinook-Kim/ITC-544/blob/main/docs/Technologies-and-Software.md) | Operating systems, applications, and services used across the network. |
 
 ---
-
-🔙 [Back to Home](Home.md) | ➡️ [Next: Directory Services & Access Control →](Directory-Services-and-Access-Control.md)
