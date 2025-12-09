@@ -12,7 +12,7 @@ Establishes the foundational architecture of the enterprise network, covering ph
 
 | Page | Description |
 |------|-------------|
-| [Network Design](docs/Network-Design.md) | Logical network topology, VLAN segmentation, routing design, and IP addressing. |
+| [Network Design](https://github.com/Jinook-Kim/ITC-544/blob/main/docs/Active-Directory-and-LDAP.md) | Logical network topology, VLAN segmentation, routing design, and IP addressing. |
 | [Hardware Planning](docs/Hardware-Planning.md) | Server hardware selection, redundancy planning, and performance justification. |
 | [Logical Topology Diagram](docs/Logical.png) | Visual representation of logical network segmentation. |
 | [Physical Topology Diagram](docs/Physical.png) | Physical layout of network devices and connectivity. |
